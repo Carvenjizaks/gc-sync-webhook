@@ -1,8 +1,1 @@
-{
-  "name": "ff-webhook-preview",
-  "private": true,
-  "version": "1.0.0",
-  "scripts": {
-    "test": "node --test test/*.test.js"
-  }
-}
+{"name":"ff-webhook-preview","type":"module","private":true,"scripts":{"test":"node --test test/*.test.js"}}
