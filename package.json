@@ -1,16 +1,8 @@
 {
-  "name": "gc-sync-webhook",
+  "name": "ff-webhook-preview",
+  "private": true,
   "version": "1.0.0",
-  "description": "Global Control contact sync webhook",
-  "main": "api/sync.js",
   "scripts": {
-    "dev": "vercel dev",
-    "deploy": "vercel --prod"
-  },
-  "dependencies": {
-    "node-fetch": "^3.3.2"
-  },
-  "devDependencies": {
-    "vercel": "^33.0.0"
+    "test": "node --test test/*.test.js"
   }
 }
